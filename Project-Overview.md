@@ -1,5 +1,3 @@
-# Developer Documentation
-
 This page provides an overview of how the project is organized for both the
 source code and documentation.
 
