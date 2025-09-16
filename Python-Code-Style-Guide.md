@@ -98,7 +98,7 @@ Objects in a class should be arranged in the following order:
 
 ### Documenting Functions
 
-```text
+```python
 
 def function_name(arg_1: str, arg_2: int) -> ReturnType:
     """Short description of function.
@@ -124,7 +124,7 @@ def function_name(arg_1: str, arg_2: int) -> ReturnType:
 
 ### Documenting Constants
 
-```text
+```python
 
 CONSTANT_NAME = value
 """Short constant description.
