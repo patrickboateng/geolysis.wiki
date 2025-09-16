@@ -13,7 +13,7 @@ these tasks:
 - Writing technical documentation
 - Branding (logo design etc.)
 
-This project has a [code of conduct](code_of_conduct.md) that we expect all contributors to 
+This project has a [code of conduct](https://github.com/patrickboateng/geolysis/blob/main/CODE_OF_CONDUCT.md) that we expect all contributors to 
 adhere to. Please read and follow it when participating in this project.
 
 ## Getting Started
