@@ -115,7 +115,7 @@ these steps:
     ```
 
   - Make your changes, following
-    the [style guide](style_guide.md).
+    the [style guide](Python-Code-Style-Guide).
     _Kindly read the style guide before contributing code to the `geolysis`
     project_.
 
