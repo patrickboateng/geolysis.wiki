@@ -1,5 +1,5 @@
 Welcome to the geolysis wiki!
 
-> [NOTE!]
+> [!NOTE]
 > _Page currently under construction_
 
