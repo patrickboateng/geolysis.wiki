@@ -5,6 +5,7 @@ Welcome to the geolysis wiki!
 
 - [Project Overview](Project-Overview)
 - [Contributing Guidelines](Contributing-Guidelines)
+- [Python Code Style Guide](Python-Code-Style-Guide)
 
 _Page currently under construction_
 
